@@ -1,6 +1,0 @@
-{
-  "name": "Leitor de Código de Barras",
-  "description": "Aplicativo web de escaneamento de códigos de barra com simulador de botão flutuante para facilitar cópia direta.",
-  "requestFramePermissions": ["camera"],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
